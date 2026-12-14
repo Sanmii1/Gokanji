@@ -6,7 +6,8 @@ Website : https://sanmii1.github.io/Gokanji/
 ## Preview
 <video width="100%" controls>
     <source src="showcase.mp4" type="video/mp4">
-</video>
+</video>  
+
 ## Arsitektur 
 [![My Skills](https://skillicons.dev/icons?i=js,html,css,bootstrap)](https://skillicons.dev)
 ### 1. Bootstrap (Framework CSS)
