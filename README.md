@@ -4,9 +4,9 @@ Version : 1.0.1
 
 Website : https://sanmii1.github.io/Gokanji/
 ## Preview  
-<video width="100%" controls>
-    <source src="./showcase.mp4" type="video/mp4">
-</video>  
+https://github.com/user-attachments/assets/c2202d00-6145-430f-83d0-14b4905709fd
+
+
 
 ## Arsitektur 
 [![My Skills](https://skillicons.dev/icons?i=js,html,css,bootstrap)](https://skillicons.dev)
