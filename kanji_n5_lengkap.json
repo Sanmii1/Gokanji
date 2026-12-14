@@ -1,0 +1,1162 @@
+{
+  "title": "Daftar Kanji JLPT N5",
+  "kanji_count": 103,
+  "level": "N5",
+  "note": [
+    "JLPT tidak menerbitkan daftar kanji resmi sejak revisi 2010. Daftar N5 merupakan daftar belajar yang umum digunakan dan jumlahnya dapat berbeda antar sumber.",
+    "On'yomi dan Kun'yomi memuat bacaan kamus yang umum/tercatat; tidak semua bacaan selalu dipakai dalam kosakata sehari-hari.",
+    "Radical adalah radikal utama menurut klasifikasi kamus, bukan daftar seluruh komponen visual kanji."
+  ],
+  "sources": [
+    {
+      "name": "KANJIDIC2 - Electronic Dictionary Research and Development Group (EDRDG)",
+      "url": "https://www.edrdg.org/wiki/index.php/KANJIDIC_Project",
+      "used_for": ["on_yomi", "kun_yomi", "stroke_count", "radical"]
+    },
+    {
+      "name": "KanjiVG - Ulrich Apel and contributors",
+      "url": "https://kanjivg.tagaini.net/",
+      "used_for": ["stroke order and component information"]
+    },
+    {
+      "name": "Japanese Language Data - Waller JLPT classifications, KANJIDIC2, KanjiVG",
+      "url": "https://github.com/jkindrix/japanese-language-data",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "kanji": [
+    {
+      "kanji": "日",
+      "arti": "hari; matahari",
+      "on_yomi": ["ニチ", "ジツ"],
+      "kun_yomi": ["ひ", "-び", "-か"],
+      "radical": {
+        "character": "日",
+        "meaning_id": "matahari"
+      },
+      "stroke_count": 4
+    },
+    {
+      "kanji": "一",
+      "arti": "satu",
+      "on_yomi": ["イチ", "イツ"],
+      "kun_yomi": ["ひと", "ひとつ"],
+      "radical": {
+        "character": "一",
+        "meaning_id": "satu"
+      },
+      "stroke_count": 1
+    },
+    {
+      "kanji": "国",
+      "arti": "negara",
+      "on_yomi": ["コク"],
+      "kun_yomi": ["くに"],
+      "radical": {
+        "character": "囗",
+        "meaning_id": "kotak/area tertutup"
+      },
+      "stroke_count": 8
+    },
+    {
+      "kanji": "会",
+      "arti": "bertemu; pertemuan",
+      "on_yomi": ["カイ", "エ"],
+      "kun_yomi": ["あう"],
+      "radical": {
+        "character": "人",
+        "meaning_id": "orang"
+      },
+      "stroke_count": 6
+    },
+    {
+      "kanji": "人",
+      "arti": "orang",
+      "on_yomi": ["ジン", "ニン"],
+      "kun_yomi": ["ひと"],
+      "radical": {
+        "character": "人",
+        "meaning_id": "orang"
+      },
+      "stroke_count": 2
+    },
+    {
+      "kanji": "年",
+      "arti": "tahun",
+      "on_yomi": ["ネン"],
+      "kun_yomi": ["とし"],
+      "radical": {
+        "character": "干",
+        "meaning_id": "perisai"
+      },
+      "stroke_count": 6
+    },
+    {
+      "kanji": "大",
+      "arti": "besar",
+      "on_yomi": ["ダイ", "タイ"],
+      "kun_yomi": ["おお", "おおきい", "おおいに"],
+      "radical": {
+        "character": "大",
+        "meaning_id": "besar"
+      },
+      "stroke_count": 3
+    },
+    {
+      "kanji": "十",
+      "arti": "sepuluh",
+      "on_yomi": ["ジュウ", "ジッ", "ジュッ"],
+      "kun_yomi": ["とお", "と"],
+      "radical": {
+        "character": "十",
+        "meaning_id": "sepuluh"
+      },
+      "stroke_count": 2
+    },
+    {
+      "kanji": "二",
+      "arti": "dua",
+      "on_yomi": ["ニ", "ジ"],
+      "kun_yomi": ["ふた", "ふたつ"],
+      "radical": {
+        "character": "二",
+        "meaning_id": "dua"
+      },
+      "stroke_count": 2
+    },
+    {
+      "kanji": "本",
+      "arti": "buku; asal",
+      "on_yomi": ["ホン"],
+      "kun_yomi": ["もと"],
+      "radical": {
+        "character": "木",
+        "meaning_id": "pohon/kayu"
+      },
+      "stroke_count": 5
+    },
+    {
+      "kanji": "中",
+      "arti": "dalam; tengah",
+      "on_yomi": ["チュウ"],
+      "kun_yomi": ["なか", "うち", "あたる"],
+      "radical": {
+        "character": "丨",
+        "meaning_id": "garis tegak"
+      },
+      "stroke_count": 4
+    },
+    {
+      "kanji": "長",
+      "arti": "panjang; pemimpin",
+      "on_yomi": ["チョウ"],
+      "kun_yomi": ["ながい", "おさ"],
+      "radical": {
+        "character": "長",
+        "meaning_id": "panjang"
+      },
+      "stroke_count": 8
+    },
+    {
+      "kanji": "出",
+      "arti": "keluar",
+      "on_yomi": ["シュツ", "スイ"],
+      "kun_yomi": ["でる", "だす", "いでる"],
+      "radical": {
+        "character": "凵",
+        "meaning_id": "wadah terbuka"
+      },
+      "stroke_count": 5
+    },
+    {
+      "kanji": "三",
+      "arti": "tiga",
+      "on_yomi": ["サン", "ゾウ"],
+      "kun_yomi": ["み", "みつ", "みっつ"],
+      "radical": {
+        "character": "一",
+        "meaning_id": "satu"
+      },
+      "stroke_count": 3
+    },
+    {
+      "kanji": "時",
+      "arti": "waktu; jam",
+      "on_yomi": ["ジ"],
+      "kun_yomi": ["とき", "-どき"],
+      "radical": {
+        "character": "日",
+        "meaning_id": "matahari"
+      },
+      "stroke_count": 10
+    },
+    {
+      "kanji": "行",
+      "arti": "pergi",
+      "on_yomi": ["コウ", "ギョウ", "アン"],
+      "kun_yomi": ["いく", "ゆく", "おこなう"],
+      "radical": {
+        "character": "行",
+        "meaning_id": "jalan/pergi"
+      },
+      "stroke_count": 6
+    },
+    {
+      "kanji": "社",
+      "arti": "perusahaan; kuil Shinto",
+      "on_yomi": ["シャ"],
+      "kun_yomi": ["やしろ"],
+      "radical": {
+        "character": "示",
+        "meaning_id": "altar"
+      },
+      "stroke_count": 7
+    },
+    {
+      "kanji": "見",
+      "arti": "melihat",
+      "on_yomi": ["ケン"],
+      "kun_yomi": ["みる", "みえる", "みせる"],
+      "radical": {
+        "character": "見",
+        "meaning_id": "melihat"
+      },
+      "stroke_count": 7
+    },
+    {
+      "kanji": "月",
+      "arti": "bulan; bulan di langit",
+      "on_yomi": ["ゲツ", "ガツ"],
+      "kun_yomi": ["つき"],
+      "radical": {
+        "character": "月",
+        "meaning_id": "bulan"
+      },
+      "stroke_count": 4
+    },
+    {
+      "kanji": "分",
+      "arti": "bagian; menit",
+      "on_yomi": ["ブン", "フン", "ブ"],
+      "kun_yomi": ["わける", "わかる", "わかれる", "わかつ"],
+      "radical": {
+        "character": "刀",
+        "meaning_id": "pisau"
+      },
+      "stroke_count": 4
+    },
+    {
+      "kanji": "後",
+      "arti": "belakang; setelah",
+      "on_yomi": ["ゴ", "コウ"],
+      "kun_yomi": ["のち", "うしろ", "あと", "おくれる"],
+      "radical": {
+        "character": "彳",
+        "meaning_id": "langkah"
+      },
+      "stroke_count": 9
+    },
+    {
+      "kanji": "前",
+      "arti": "depan; sebelum",
+      "on_yomi": ["ゼン"],
+      "kun_yomi": ["まえ"],
+      "radical": {
+        "character": "刀",
+        "meaning_id": "pisau"
+      },
+      "stroke_count": 9
+    },
+    {
+      "kanji": "生",
+      "arti": "hidup; lahir",
+      "on_yomi": ["セイ", "ショウ"],
+      "kun_yomi": ["いきる", "いかす", "うまれる", "うむ", "おう", "はえる", "なま"],
+      "radical": {
+        "character": "生",
+        "meaning_id": "hidup"
+      },
+      "stroke_count": 5
+    },
+    {
+      "kanji": "五",
+      "arti": "lima",
+      "on_yomi": ["ゴ"],
+      "kun_yomi": ["いつ", "いつつ"],
+      "radical": {
+        "character": "二",
+        "meaning_id": "dua"
+      },
+      "stroke_count": 4
+    },
+    {
+      "kanji": "間",
+      "arti": "jarak; sela; waktu",
+      "on_yomi": ["カン", "ケン"],
+      "kun_yomi": ["あいだ", "ま"],
+      "radical": {
+        "character": "門",
+        "meaning_id": "gerbang"
+      },
+      "stroke_count": 12
+    },
+    {
+      "kanji": "上",
+      "arti": "atas",
+      "on_yomi": ["ジョウ", "ショウ"],
+      "kun_yomi": ["うえ", "うわ", "かみ", "あげる", "あがる", "のぼる"],
+      "radical": {
+        "character": "一",
+        "meaning_id": "satu"
+      },
+      "stroke_count": 3
+    },
+    {
+      "kanji": "東",
+      "arti": "timur",
+      "on_yomi": ["トウ"],
+      "kun_yomi": ["ひがし"],
+      "radical": {
+        "character": "木",
+        "meaning_id": "pohon/kayu"
+      },
+      "stroke_count": 8
+    },
+    {
+      "kanji": "四",
+      "arti": "empat",
+      "on_yomi": ["シ"],
+      "kun_yomi": ["よ", "よつ", "よっつ", "よん"],
+      "radical": {
+        "character": "囗",
+        "meaning_id": "kotak/area tertutup"
+      },
+      "stroke_count": 5
+    },
+    {
+      "kanji": "今",
+      "arti": "sekarang",
+      "on_yomi": ["コン", "キン"],
+      "kun_yomi": ["いま"],
+      "radical": {
+        "character": "人",
+        "meaning_id": "orang"
+      },
+      "stroke_count": 4
+    },
+    {
+      "kanji": "新",
+      "arti": "baru",
+      "on_yomi": ["シン"],
+      "kun_yomi": ["あたらしい", "あらた", "にい"],
+      "radical": {
+        "character": "斤",
+        "meaning_id": "kapak"
+      },
+      "stroke_count": 13
+    },
+    {
+      "kanji": "金",
+      "arti": "emas; uang",
+      "on_yomi": ["キン", "コン", "ゴン"],
+      "kun_yomi": ["かね", "かな", "-がね"],
+      "radical": {
+        "character": "金",
+        "meaning_id": "emas/logam"
+      },
+      "stroke_count": 8
+    },
+    {
+      "kanji": "九",
+      "arti": "sembilan",
+      "on_yomi": ["キュウ", "ク"],
+      "kun_yomi": ["ここの", "ここのつ"],
+      "radical": {
+        "character": "乙",
+        "meaning_id": "kait"
+      },
+      "stroke_count": 2
+    },
+    {
+      "kanji": "入",
+      "arti": "masuk",
+      "on_yomi": ["ニュウ"],
+      "kun_yomi": ["いる", "いれる", "はいる"],
+      "radical": {
+        "character": "入",
+        "meaning_id": "masuk"
+      },
+      "stroke_count": 2
+    },
+    {
+      "kanji": "立",
+      "arti": "berdiri",
+      "on_yomi": ["リツ", "リュウ"],
+      "kun_yomi": ["たつ", "たてる"],
+      "radical": {
+        "character": "立",
+        "meaning_id": "berdiri"
+      },
+      "stroke_count": 5
+    },
+    {
+      "kanji": "手",
+      "arti": "tangan",
+      "on_yomi": ["シュ"],
+      "kun_yomi": ["て", "た"],
+      "radical": {
+        "character": "手",
+        "meaning_id": "tangan"
+      },
+      "stroke_count": 4
+    },
+    {
+      "kanji": "学",
+      "arti": "belajar; ilmu",
+      "on_yomi": ["ガク"],
+      "kun_yomi": ["まなぶ"],
+      "radical": {
+        "character": "子",
+        "meaning_id": "anak"
+      },
+      "stroke_count": 8
+    },
+    {
+      "kanji": "高",
+      "arti": "tinggi; mahal",
+      "on_yomi": ["コウ"],
+      "kun_yomi": ["たかい", "たか", "たかまる", "たかめる"],
+      "radical": {
+        "character": "高",
+        "meaning_id": "tinggi"
+      },
+      "stroke_count": 10
+    },
+    {
+      "kanji": "円",
+      "arti": "yen; lingkaran",
+      "on_yomi": ["エン"],
+      "kun_yomi": ["まるい", "まる"],
+      "radical": {
+        "character": "囗",
+        "meaning_id": "kotak/area tertutup"
+      },
+      "stroke_count": 4
+    },
+    {
+      "kanji": "子",
+      "arti": "anak",
+      "on_yomi": ["シ", "ス", "ツ"],
+      "kun_yomi": ["こ", "ね"],
+      "radical": {
+        "character": "子",
+        "meaning_id": "anak"
+      },
+      "stroke_count": 3
+    },
+    {
+      "kanji": "目",
+      "arti": "mata",
+      "on_yomi": ["モク", "ボク"],
+      "kun_yomi": ["め", "ま"],
+      "radical": {
+        "character": "目",
+        "meaning_id": "mata"
+      },
+      "stroke_count": 5
+    },
+    {
+      "kanji": "外",
+      "arti": "luar",
+      "on_yomi": ["ガイ", "ゲ"],
+      "kun_yomi": ["そと", "ほか", "はずす", "はずれる"],
+      "radical": {
+        "character": "夕",
+        "meaning_id": "malam"
+      },
+      "stroke_count": 5
+    },
+    {
+      "kanji": "言",
+      "arti": "berkata",
+      "on_yomi": ["ゲン", "ゴン"],
+      "kun_yomi": ["いう", "こと"],
+      "radical": {
+        "character": "言",
+        "meaning_id": "ucapan"
+      },
+      "stroke_count": 7
+    },
+    {
+      "kanji": "八",
+      "arti": "delapan",
+      "on_yomi": ["ハチ"],
+      "kun_yomi": ["や", "やつ", "やっつ", "よう"],
+      "radical": {
+        "character": "八",
+        "meaning_id": "delapan"
+      },
+      "stroke_count": 2
+    },
+    {
+      "kanji": "六",
+      "arti": "enam",
+      "on_yomi": ["ロク", "リク"],
+      "kun_yomi": ["む", "むつ", "むっつ", "むい"],
+      "radical": {
+        "character": "八",
+        "meaning_id": "delapan"
+      },
+      "stroke_count": 4
+    },
+    {
+      "kanji": "下",
+      "arti": "bawah",
+      "on_yomi": ["カ", "ゲ"],
+      "kun_yomi": ["した", "しも", "もと", "さげる", "さがる", "くだる", "くだす", "おろす", "おりる"],
+      "radical": {
+        "character": "一",
+        "meaning_id": "satu"
+      },
+      "stroke_count": 3
+    },
+    {
+      "kanji": "来",
+      "arti": "datang",
+      "on_yomi": ["ライ", "タイ"],
+      "kun_yomi": ["くる", "きたる", "き", "こ"],
+      "radical": {
+        "character": "人",
+        "meaning_id": "orang"
+      },
+      "stroke_count": 7
+    },
+    {
+      "kanji": "気",
+      "arti": "perasaan; energi; udara",
+      "on_yomi": ["キ", "ケ"],
+      "kun_yomi": ["いき"],
+      "radical": {
+        "character": "气",
+        "meaning_id": "uap/udara"
+      },
+      "stroke_count": 6
+    },
+    {
+      "kanji": "小",
+      "arti": "kecil",
+      "on_yomi": ["ショウ"],
+      "kun_yomi": ["ちいさい", "こ", "お"],
+      "radical": {
+        "character": "小",
+        "meaning_id": "kecil"
+      },
+      "stroke_count": 3
+    },
+    {
+      "kanji": "七",
+      "arti": "tujuh",
+      "on_yomi": ["シチ"],
+      "kun_yomi": ["なな", "ななつ", "なの"],
+      "radical": {
+        "character": "一",
+        "meaning_id": "satu"
+      },
+      "stroke_count": 2
+    },
+    {
+      "kanji": "山",
+      "arti": "gunung",
+      "on_yomi": ["サン", "セン"],
+      "kun_yomi": ["やま"],
+      "radical": {
+        "character": "山",
+        "meaning_id": "gunung"
+      },
+      "stroke_count": 3
+    },
+    {
+      "kanji": "話",
+      "arti": "berbicara; cerita",
+      "on_yomi": ["ワ"],
+      "kun_yomi": ["はなす", "はなし"],
+      "radical": {
+        "character": "言",
+        "meaning_id": "ucapan"
+      },
+      "stroke_count": 13
+    },
+    {
+      "kanji": "多",
+      "arti": "banyak",
+      "on_yomi": ["タ"],
+      "kun_yomi": ["おおい", "まさに"],
+      "radical": {
+        "character": "夕",
+        "meaning_id": "malam"
+      },
+      "stroke_count": 6
+    },
+    {
+      "kanji": "安",
+      "arti": "murah; aman",
+      "on_yomi": ["アン"],
+      "kun_yomi": ["やすい", "やすんじる"],
+      "radical": {
+        "character": "宀",
+        "meaning_id": "atap"
+      },
+      "stroke_count": 6
+    },
+    {
+      "kanji": "女",
+      "arti": "perempuan",
+      "on_yomi": ["ジョ", "ニョ", "ニョウ"],
+      "kun_yomi": ["おんな", "め"],
+      "radical": {
+        "character": "女",
+        "meaning_id": "perempuan"
+      },
+      "stroke_count": 3
+    },
+    {
+      "kanji": "北",
+      "arti": "utara",
+      "on_yomi": ["ホク"],
+      "kun_yomi": ["きた", "そむく", "にげる"],
+      "radical": {
+        "character": "匕",
+        "meaning_id": "sendok"
+      },
+      "stroke_count": 5
+    },
+    {
+      "kanji": "午",
+      "arti": "siang",
+      "on_yomi": ["ゴ"],
+      "kun_yomi": ["うま"],
+      "radical": {
+        "character": "十",
+        "meaning_id": "sepuluh"
+      },
+      "stroke_count": 4
+    },
+    {
+      "kanji": "百",
+      "arti": "seratus",
+      "on_yomi": ["ヒャク", "ビャク"],
+      "kun_yomi": ["もも"],
+      "radical": {
+        "character": "白",
+        "meaning_id": "putih"
+      },
+      "stroke_count": 6
+    },
+    {
+      "kanji": "書",
+      "arti": "menulis",
+      "on_yomi": ["ショ"],
+      "kun_yomi": ["かく", "-がき"],
+      "radical": {
+        "character": "曰",
+        "meaning_id": "berkata"
+      },
+      "stroke_count": 10
+    },
+    {
+      "kanji": "先",
+      "arti": "sebelumnya; depan",
+      "on_yomi": ["セン"],
+      "kun_yomi": ["さき", "まず"],
+      "radical": {
+        "character": "儿",
+        "meaning_id": "kaki manusia"
+      },
+      "stroke_count": 6
+    },
+    {
+      "kanji": "名",
+      "arti": "nama",
+      "on_yomi": ["メイ", "ミョウ"],
+      "kun_yomi": ["な"],
+      "radical": {
+        "character": "口",
+        "meaning_id": "mulut"
+      },
+      "stroke_count": 6
+    },
+    {
+      "kanji": "川",
+      "arti": "sungai",
+      "on_yomi": ["セン"],
+      "kun_yomi": ["かわ"],
+      "radical": {
+        "character": "巛",
+        "meaning_id": "sungai"
+      },
+      "stroke_count": 3
+    },
+    {
+      "kanji": "千",
+      "arti": "seribu",
+      "on_yomi": ["セン"],
+      "kun_yomi": ["ち"],
+      "radical": {
+        "character": "十",
+        "meaning_id": "sepuluh"
+      },
+      "stroke_count": 3
+    },
+    {
+      "kanji": "道",
+      "arti": "jalan",
+      "on_yomi": ["ドウ", "トウ"],
+      "kun_yomi": ["みち"],
+      "radical": {
+        "character": "辵",
+        "meaning_id": "berjalan"
+      },
+      "stroke_count": 12
+    },
+    {
+      "kanji": "水",
+      "arti": "air",
+      "on_yomi": ["スイ"],
+      "kun_yomi": ["みず", "みず-"],
+      "radical": {
+        "character": "水",
+        "meaning_id": "air"
+      },
+      "stroke_count": 4
+    },
+    {
+      "kanji": "半",
+      "arti": "setengah",
+      "on_yomi": ["ハン"],
+      "kun_yomi": ["なかば"],
+      "radical": {
+        "character": "十",
+        "meaning_id": "sepuluh"
+      },
+      "stroke_count": 5
+    },
+    {
+      "kanji": "男",
+      "arti": "laki-laki",
+      "on_yomi": ["ダン", "ナン"],
+      "kun_yomi": ["おとこ", "お"],
+      "radical": {
+        "character": "田",
+        "meaning_id": "ladang"
+      },
+      "stroke_count": 7
+    },
+    {
+      "kanji": "西",
+      "arti": "barat",
+      "on_yomi": ["セイ", "サイ", "ス"],
+      "kun_yomi": ["にし"],
+      "radical": {
+        "character": "襾",
+        "meaning_id": "penutup/barat"
+      },
+      "stroke_count": 6
+    },
+    {
+      "kanji": "電",
+      "arti": "listrik",
+      "on_yomi": ["デン"],
+      "kun_yomi": [],
+      "radical": {
+        "character": "雨",
+        "meaning_id": "hujan"
+      },
+      "stroke_count": 13
+    },
+    {
+      "kanji": "口",
+      "arti": "mulut",
+      "on_yomi": ["コウ", "ク"],
+      "kun_yomi": ["くち"],
+      "radical": {
+        "character": "口",
+        "meaning_id": "mulut"
+      },
+      "stroke_count": 3
+    },
+    {
+      "kanji": "少",
+      "arti": "sedikit",
+      "on_yomi": ["ショウ"],
+      "kun_yomi": ["すくない", "すこし"],
+      "radical": {
+        "character": "小",
+        "meaning_id": "kecil"
+      },
+      "stroke_count": 4
+    },
+    {
+      "kanji": "校",
+      "arti": "sekolah",
+      "on_yomi": ["コウ", "キョウ"],
+      "kun_yomi": [],
+      "radical": {
+        "character": "木",
+        "meaning_id": "pohon/kayu"
+      },
+      "stroke_count": 10
+    },
+    {
+      "kanji": "語",
+      "arti": "bahasa; kata",
+      "on_yomi": ["ゴ"],
+      "kun_yomi": ["かたる", "かたらう"],
+      "radical": {
+        "character": "言",
+        "meaning_id": "ucapan"
+      },
+      "stroke_count": 14
+    },
+    {
+      "kanji": "空",
+      "arti": "langit; kosong",
+      "on_yomi": ["クウ"],
+      "kun_yomi": ["そら", "あく", "あける", "から"],
+      "radical": {
+        "character": "穴",
+        "meaning_id": "lubang"
+      },
+      "stroke_count": 8
+    },
+    {
+      "kanji": "土",
+      "arti": "tanah",
+      "on_yomi": ["ド", "ト"],
+      "kun_yomi": ["つち"],
+      "radical": {
+        "character": "土",
+        "meaning_id": "tanah"
+      },
+      "stroke_count": 3
+    },
+    {
+      "kanji": "木",
+      "arti": "pohon; kayu",
+      "on_yomi": ["ボク", "モク"],
+      "kun_yomi": ["き", "こ-"],
+      "radical": {
+        "character": "木",
+        "meaning_id": "pohon/kayu"
+      },
+      "stroke_count": 4
+    },
+    {
+      "kanji": "聞",
+      "arti": "mendengar; bertanya",
+      "on_yomi": ["ブン", "モン"],
+      "kun_yomi": ["きく", "きこえる"],
+      "radical": {
+        "character": "耳",
+        "meaning_id": "telinga"
+      },
+      "stroke_count": 14
+    },
+    {
+      "kanji": "食",
+      "arti": "makan",
+      "on_yomi": ["ショク", "ジキ"],
+      "kun_yomi": ["くう", "くらう", "たべる"],
+      "radical": {
+        "character": "食",
+        "meaning_id": "makan"
+      },
+      "stroke_count": 9
+    },
+    {
+      "kanji": "車",
+      "arti": "mobil; kendaraan",
+      "on_yomi": ["シャ"],
+      "kun_yomi": ["くるま"],
+      "radical": {
+        "character": "車",
+        "meaning_id": "kendaraan"
+      },
+      "stroke_count": 7
+    },
+    {
+      "kanji": "何",
+      "arti": "apa",
+      "on_yomi": ["カ"],
+      "kun_yomi": ["なに", "なん", "なに-"],
+      "radical": {
+        "character": "人",
+        "meaning_id": "orang"
+      },
+      "stroke_count": 7
+    },
+    {
+      "kanji": "南",
+      "arti": "selatan",
+      "on_yomi": ["ナン", "ナ"],
+      "kun_yomi": ["みなみ"],
+      "radical": {
+        "character": "十",
+        "meaning_id": "sepuluh"
+      },
+      "stroke_count": 9
+    },
+    {
+      "kanji": "足",
+      "arti": "kaki",
+      "on_yomi": ["ソク"],
+      "kun_yomi": ["あし", "たりる", "たる", "たす"],
+      "radical": {
+        "character": "足",
+        "meaning_id": "kaki"
+      },
+      "stroke_count": 7
+    },
+    {
+      "kanji": "万",
+      "arti": "sepuluh ribu",
+      "on_yomi": ["マン", "バン"],
+      "kun_yomi": ["よろず"],
+      "radical": {
+        "character": "一",
+        "meaning_id": "satu"
+      },
+      "stroke_count": 3
+    },
+    {
+      "kanji": "店",
+      "arti": "toko",
+      "on_yomi": ["テン"],
+      "kun_yomi": ["みせ", "たな"],
+      "radical": {
+        "character": "广",
+        "meaning_id": "bangunan beratap"
+      },
+      "stroke_count": 8
+    },
+    {
+      "kanji": "毎",
+      "arti": "setiap",
+      "on_yomi": ["マイ"],
+      "kun_yomi": ["ごと", "-ごとに"],
+      "radical": {
+        "character": "毋",
+        "meaning_id": "ibu/larangan"
+      },
+      "stroke_count": 6
+    },
+    {
+      "kanji": "白",
+      "arti": "putih",
+      "on_yomi": ["ハク", "ビャク"],
+      "kun_yomi": ["しろ", "しら", "しろい"],
+      "radical": {
+        "character": "白",
+        "meaning_id": "putih"
+      },
+      "stroke_count": 5
+    },
+    {
+      "kanji": "古",
+      "arti": "lama; tua",
+      "on_yomi": ["コ"],
+      "kun_yomi": ["ふるい", "ふるす"],
+      "radical": {
+        "character": "口",
+        "meaning_id": "mulut"
+      },
+      "stroke_count": 5
+    },
+    {
+      "kanji": "天",
+      "arti": "langit",
+      "on_yomi": ["テン"],
+      "kun_yomi": ["あまつ", "あめ", "あま"],
+      "radical": {
+        "character": "大",
+        "meaning_id": "besar"
+      },
+      "stroke_count": 4
+    },
+    {
+      "kanji": "買",
+      "arti": "membeli",
+      "on_yomi": ["バイ"],
+      "kun_yomi": ["かう"],
+      "radical": {
+        "character": "貝",
+        "meaning_id": "kerang/uang"
+      },
+      "stroke_count": 12
+    },
+    {
+      "kanji": "週",
+      "arti": "minggu",
+      "on_yomi": ["シュウ"],
+      "kun_yomi": [],
+      "radical": {
+        "character": "辵",
+        "meaning_id": "berjalan"
+      },
+      "stroke_count": 11
+    },
+    {
+      "kanji": "母",
+      "arti": "ibu",
+      "on_yomi": ["ボ"],
+      "kun_yomi": ["はは", "も"],
+      "radical": {
+        "character": "毋",
+        "meaning_id": "ibu/larangan"
+      },
+      "stroke_count": 5
+    },
+    {
+      "kanji": "火",
+      "arti": "api",
+      "on_yomi": ["カ"],
+      "kun_yomi": ["ひ", "ほ"],
+      "radical": {
+        "character": "火",
+        "meaning_id": "api"
+      },
+      "stroke_count": 4
+    },
+    {
+      "kanji": "花",
+      "arti": "bunga",
+      "on_yomi": ["カ", "ケ"],
+      "kun_yomi": ["はな"],
+      "radical": {
+        "character": "艸",
+        "meaning_id": "rumput"
+      },
+      "stroke_count": 7
+    },
+    {
+      "kanji": "右",
+      "arti": "kanan",
+      "on_yomi": ["ウ", "ユウ"],
+      "kun_yomi": ["みぎ"],
+      "radical": {
+        "character": "口",
+        "meaning_id": "mulut"
+      },
+      "stroke_count": 5
+    },
+    {
+      "kanji": "読",
+      "arti": "membaca",
+      "on_yomi": ["ドク", "トク", "トウ"],
+      "kun_yomi": ["よむ", "-よみ"],
+      "radical": {
+        "character": "言",
+        "meaning_id": "ucapan"
+      },
+      "stroke_count": 14
+    },
+    {
+      "kanji": "友",
+      "arti": "teman",
+      "on_yomi": ["ユウ"],
+      "kun_yomi": ["とも"],
+      "radical": {
+        "character": "又",
+        "meaning_id": "tangan kanan"
+      },
+      "stroke_count": 4
+    },
+    {
+      "kanji": "左",
+      "arti": "kiri",
+      "on_yomi": ["サ", "シャ"],
+      "kun_yomi": ["ひだり"],
+      "radical": {
+        "character": "工",
+        "meaning_id": "pekerjaan"
+      },
+      "stroke_count": 5
+    },
+    {
+      "kanji": "休",
+      "arti": "istirahat; libur",
+      "on_yomi": ["キュウ"],
+      "kun_yomi": ["やすむ", "やすまる", "やすめる"],
+      "radical": {
+        "character": "人",
+        "meaning_id": "orang"
+      },
+      "stroke_count": 6
+    },
+    {
+      "kanji": "父",
+      "arti": "ayah",
+      "on_yomi": ["フ"],
+      "kun_yomi": ["ちち"],
+      "radical": {
+        "character": "父",
+        "meaning_id": "ayah"
+      },
+      "stroke_count": 4
+    },
+    {
+      "kanji": "駅",
+      "arti": "stasiun",
+      "on_yomi": ["エキ"],
+      "kun_yomi": [],
+      "radical": {
+        "character": "馬",
+        "meaning_id": "kuda"
+      },
+      "stroke_count": 14
+    },
+    {
+      "kanji": "雨",
+      "arti": "hujan",
+      "on_yomi": ["ウ"],
+      "kun_yomi": ["あめ", "あま-"],
+      "radical": {
+        "character": "雨",
+        "meaning_id": "hujan"
+      },
+      "stroke_count": 8
+    },
+    {
+      "kanji": "飲",
+      "arti": "minum",
+      "on_yomi": ["イン", "オン"],
+      "kun_yomi": ["のむ", "のみ-"],
+      "radical": {
+        "character": "食",
+        "meaning_id": "makan"
+      },
+      "stroke_count": 12
+    },
+    {
+      "kanji": "魚",
+      "arti": "ikan",
+      "on_yomi": ["ギョ"],
+      "kun_yomi": ["うお", "さかな", "-ざかな"],
+      "radical": {
+        "character": "魚",
+        "meaning_id": "ikan"
+      },
+      "stroke_count": 11
+    },
+    {
+      "kanji": "耳",
+      "arti": "telinga",
+      "on_yomi": ["ジ"],
+      "kun_yomi": ["みみ"],
+      "radical": {
+        "character": "耳",
+        "meaning_id": "telinga"
+      },
+      "stroke_count": 6
+    }
+  ]
+}

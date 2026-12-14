@@ -1,0 +1,540 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="icon" type="image/x-icon" href="/n5-favicon.ico" />
+    <title>Gokanji</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet" />
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+  </head>
+  <style>
+    * {
+      font-family: "Poppins", "Arial";
+    }
+
+    .navbar .container-md {
+      background-color: #000000;
+    }
+
+    .container-md .logo-title {
+      font-weight: 600;
+    }
+
+    .container-md button {
+      background-color: #fff;
+    }
+
+    .tilt-card {
+      position: relative;
+      transform-style: preserve-3d;
+      transition: transform 0.1s ease-out;
+      will-change: transform;
+    }
+
+    .tilt-card:hover {
+      transform: scale(1.03);
+    }
+
+    .bubbles-parent {
+      position: relative;
+    }
+
+    .bubbles {
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      z-index: -1;
+      overflow: hidden;
+      top: 0;
+      left: 0;
+    }
+    .bubble {
+      position: absolute;
+      bottom: -100px;
+      width: 40px;
+      height: 40px;
+      background: #cccccc;
+      border-radius: 50%;
+      opacity: 0.5;
+      animation: rise 10s infinite ease-in;
+    }
+    .bubble:nth-child(1) {
+      width: 40px;
+      height: 40px;
+      left: 10%;
+      animation-duration: 8s;
+    }
+    .bubble:nth-child(2) {
+      width: 20px;
+      height: 20px;
+      left: 20%;
+      animation-duration: 5s;
+      animation-delay: 1s;
+    }
+    .bubble:nth-child(3) {
+      width: 50px;
+      height: 50px;
+      left: 35%;
+      animation-duration: 7s;
+      animation-delay: 2s;
+    }
+    .bubble:nth-child(4) {
+      width: 80px;
+      height: 80px;
+      left: 50%;
+      animation-duration: 11s;
+      animation-delay: 0s;
+    }
+    .bubble:nth-child(5) {
+      width: 35px;
+      height: 35px;
+      left: 55%;
+      animation-duration: 6s;
+      animation-delay: 1s;
+    }
+    .bubble:nth-child(6) {
+      width: 45px;
+      height: 45px;
+      left: 65%;
+      animation-duration: 8s;
+      animation-delay: 3s;
+    }
+    .bubble:nth-child(7) {
+      width: 90px;
+      height: 90px;
+      left: 70%;
+      animation-duration: 12s;
+      animation-delay: 2s;
+    }
+    .bubble:nth-child(8) {
+      width: 25px;
+      height: 25px;
+      left: 80%;
+      animation-duration: 6s;
+      animation-delay: 2s;
+    }
+    .bubble:nth-child(9) {
+      width: 15px;
+      height: 15px;
+      left: 70%;
+      animation-duration: 5s;
+      animation-delay: 1s;
+    }
+    .bubble:nth-child(10) {
+      width: 90px;
+      height: 90px;
+      left: 25%;
+      animation-duration: 10s;
+      animation-delay: 4s;
+    }
+
+    h1,
+    h2 {
+      font-weight: bold;
+    }
+
+    #daftarKanji .card-text {
+      font-weight: bolder;
+      font-size: 6rem;
+    }
+    @keyframes rise {
+      0% {
+        bottom: -100px;
+        transform: translateX(0);
+      }
+      50% {
+        transform: translate(100px);
+      }
+      100% {
+        bottom: 1080px;
+        transform: translateX(-200px);
+      }
+    }
+
+    /* DEMO-SPECIFIC STYLES */
+    .typewriter h1 {
+      color: #000;
+      font-family: "Poppins", "Arial";
+      font-weight: bold;
+      overflow: hidden; /* Ensures the content is not revealed until the animation */
+      border-right: 0.15em solid #000; /* The typwriter cursor */
+      white-space: nowrap; /* Keeps the content on a single line */
+      margin: 0 auto; /* Gives that scrolling effect as the typing happens */
+      letter-spacing: 0.15em; /* Adjust as needed */
+      animation: typing 3.5s steps(30, end), blink-caret 0.5s step-end infinite;
+    }
+
+    /* The typing effect */
+    @keyframes typing {
+      from {
+        width: 0;
+      }
+      to {
+        width: 100%;
+      }
+    }
+
+    /* The typewriter cursor effect */
+    @keyframes blink-caret {
+      from,
+      to {
+        border-color: transparent;
+      }
+      50% {
+        border-color: #000;
+      }
+    }
+
+    .nav-link:hover {
+      transition: 500ms;
+      color: orange !important;
+    }
+
+    @media (max-width: 768px) {
+      .container-md {
+        border-radius: 0 !important;
+      }
+      .navbar {
+        padding: 0px !important;
+      }
+    }
+  </style>
+  <body>
+    <!-- Navbar -->
+    <div class="bubbles-parent">
+      <section class="sticky">
+        <div class="bubbles">
+          <div class="bubble"></div>
+          <div class="bubble"></div>
+          <div class="bubble"></div>
+          <div class="bubble"></div>
+          <div class="bubble"></div>
+          <div class="bubble"></div>
+          <div class="bubble"></div>
+          <div class="bubble"></div>
+          <div class="bubble"></div>
+          <div class="bubble"></div>
+        </div>
+      </section>
+      <nav class="navbar navbar-expand-lg mt-md-3">
+        <div class="p-3 container-md rounded-pill shadow">
+          <a class="navbar-brand text-white ms-2 logo-title" href="#beranda">
+            <img src="./n5-favicon.svg" alt="Logo" width="30" height="30" class="d-inline-block align-text-top" />
+            <span class="ms-3">Gokanji</span>
+          </a>
+          <button class="navbar-toggler me-2" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav">
+              <li class="nav-item">
+                <a class="nav-link text-white" aria-current="page" href="#beranda">Beranda</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link text-white" href="#daftarKanji">Kanji</a>
+              </li>
+            </ul>
+          </div>
+          <a class="navbar-brand text-white me-2 d-lg-block d-none" href="https://github.com/Sanmii1" target="_blank">
+            <svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" fill="currentColor" class="bi bi-github" viewBox="0 0 16 16">
+              <path
+                d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8"
+              />
+            </svg>
+            <span class="ms-3">Sanmii1</span>
+          </a>
+        </div>
+      </nav>
+      <!-- Navbar -->
+
+      <!-- Hero -->
+      <div class="container-md mt-5 hero" id="beranda">
+        <div class="d-flex flex-column flex-md-row-reverse flex-md-row">
+          <div class="col-12 col-md-6">
+            <div class="tilt-card card mx-auto shadow rounded-5" style="width: 18rem">
+              <img src="gokanji-n5.webp" class="card-img-top" alt="Gokanji-N5" />
+            </div>
+          </div>
+          <div class="col-12 col-md-6 p-2 p-md-0 text-center text-md-start">
+            <div class="typewriter d-inline-block mt-5">
+              <h1>Selamat Datang</h1>
+            </div>
+            <p class="mt-2" style="text-align: justify">Gokanji menyediakan koleksi lengkap Kanji JLPT N5 yang dapat Anda pelajari untuk mempersiapkan diri menghadapi ujian JLPT N5. Seluruh materi di Gokanji dapat diakses secara gratis.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- Hero -->
+
+    <!-- Kanji -->
+
+    <div class="container-md mt-5">
+      <hr />
+      <h2 class="text-center">Daftar Kanji</h2>
+      <nav aria-label="Page navigation example" class="mt-3 pb-2" id="pagination">
+        <ul class="pagination d-flex justify-content-center">
+          <li class="page-item"><a class="page-link text-black">Previous</a></li>
+          <li class="page-item"><a class="page-link text-white bg-dark">1</a></li>
+          <li class="page-item"><a class="page-link text-black">2</a></li>
+          <li class="page-item"><a class="page-link text-black">3</a></li>
+          <li class="page-item"><a class="page-link text-black">Next</a></li>
+        </ul>
+      </nav>
+      <div class="mt-3">
+        <div class="row gy-5" id="daftarKanji"></div>
+      </div>
+    </div>
+
+    <!-- Kanji -->
+
+    <!-- Footer -->
+    <div class="container-fluid bg-dark p-5 mt-3" id="daftarKanji">
+      <div class="container-md">
+        <p class="text-white text-center">&copy; 2026 Gokanji. All Rights Reserved.</p>
+      </div>
+    </div>
+    <!-- Footer -->
+
+    <!-- Modal -->
+    <div id="daftarModal"></div>
+    <!-- Modal -->
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
+
+    <script>
+      const card = document.querySelector(".tilt-card");
+      const maxTilt = 18;
+      card.style.perspective = "900px";
+      card.addEventListener("mousemove", (e) => {
+        const r = card.getBoundingClientRect();
+        const px = (e.clientX - r.left) / r.width;
+        const py = (e.clientY - r.top) / r.height;
+        const rx = (0.5 - py) * maxTilt * 2;
+        const ry = (px - 0.5) * maxTilt * 2;
+        card.style.transform = `perspective(900px) rotateX(${rx}deg) rotateY(${ry}deg)`;
+      });
+      card.addEventListener("mouseleave", () => {
+        card.style.transform = "perspective(900px) rotateX(0) rotateY(0)";
+      });
+    </script>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+      AOS.init();
+    </script>
+
+    <!-- Dom Ambil data -->
+    <script>
+      const daftarKanjiDiv = document.getElementById("daftarKanji");
+      const daftarModalDiv = document.getElementById("daftarModal");
+      document.addEventListener("DOMContentLoaded", getData);
+
+      function getData() {
+        const xhr = new XMLHttpRequest();
+
+        xhr.open("GET", "kanji_n5_lengkap.json", true);
+
+        xhr.onload = function () {
+          if (this.status == 200) {
+            let daftarKanji = JSON.parse(this.responseText).kanji;
+
+            const paginationDiv = document.getElementById("pagination");
+            const ulElement = paginationDiv.getElementsByClassName("pagination")[0];
+            const liElement = ulElement.getElementsByClassName("page-item");
+            const allAnchorElement = ulElement.getElementsByClassName("page-link");
+            const previousAnchorElement = allAnchorElement[0];
+            const nextAnchorElement = allAnchorElement[4];
+            const maxLengthNumberPagination = (daftarKanji.length - (daftarKanji.length % 6)) / 6 + 1;
+            let output = "";
+            let outputModal = "";
+
+            let numberActive = 1;
+            let min = 0;
+
+            function renderCard() {
+              output = "";
+              outputModal = "";
+              daftarKanjiDiv.innerHTML = "";
+              daftarModalDiv.innerHTML = "";
+              for (let index = (min + numberActive - 1) * 6; index < (min + numberActive - 1) * 6 + 6; index++) {
+                try {
+                  const kanji = daftarKanji[index];
+                  output += `<div class="col col-sm-6 col-md-4" data-aos="fade-up">
+                  <div class="card border-1 mx-auto shadow-sm" style="width: 18rem">
+                    <div class="card-body text-center">
+                      <h5 class="card-title">Kanji #${index + 1}</h5>
+                      <p class="card-text">${kanji.kanji}</p>
+                      <p>${kanji.arti}</p>
+                      <a type="button" class="btn btn-dark" data-bs-toggle="modal" data-bs-target="#${index + 1}">Detail</a>
+                    </div>
+                  </div>
+                </div>`;
+
+                  outputModal += `<div class="modal fade" id="${index + 1}" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+              <div class="modal-dialog">
+                <div class="modal-content">
+                  <div class="modal-header">
+                    <h1 class="modal-title fs-5" id="exampleModalLabel">Detail Kanji</h1>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                  </div>
+                  <div class="modal-body">
+                    <h2>${kanji.kanji}</h2>
+                    <p>Arti : ${kanji.arti}</p>
+                    <h5>Cara baca</h5>
+                    <p>Kun : ${kanji.kun_yomi}</p>
+                    <p>On : ${kanji.on_yomi}</p>
+                    <h5>Radikal</h5>
+                    <p>Radikal : ${kanji.radical.character}</p>
+                    <p>Arti Radikal : ${kanji.radical.meaning_id}</p>
+                    <h5>Garis</h5>
+                    <p>Total Garis : ${kanji.stroke_count}</p>
+                  </div>
+                  <div class="modal-footer">
+                    <button type="button" class="btn btn-dark" data-bs-dismiss="modal">Mengerti</button>
+                  </div>
+                </div>
+              </div>
+            </div>`;
+                } catch (error) {
+                  break;
+                }
+              }
+              daftarKanjiDiv.innerHTML += output;
+              daftarModalDiv.innerHTML += outputModal;
+            }
+
+            renderCard();
+            for (let index = 1; index < liElement.length - 1; index++) {
+              liElement[index].addEventListener("click", () => {
+                const thisAnchorElement = liElement[index].getElementsByTagName("a")[0];
+                for (let anchorIndex = 1; anchorIndex < allAnchorElement.length - 1; anchorIndex++) {
+                  const classList = allAnchorElement[anchorIndex].classList;
+                  for (let classIndex = 0; classIndex < classList.length; classIndex++) {
+                    const cls = classList[classIndex];
+
+                    if (cls === "text-white" || cls === "bg-dark") {
+                      allAnchorElement[anchorIndex].classList.remove("text-white");
+                      allAnchorElement[anchorIndex].classList.remove("bg-dark");
+                      allAnchorElement[anchorIndex].classList.add("text-black");
+                    }
+                  }
+                }
+                numberActive = index;
+                thisAnchorElement.classList.add("text-white");
+                thisAnchorElement.classList.add("bg-dark");
+                renderCard();
+              });
+            }
+
+            previousAnchorElement.addEventListener("click", () => {
+              allAnchorElement[1].classList.add("text-black");
+              if (numberActive > 1) {
+                numberActive -= 1;
+                for (let anchorIndex = 1; anchorIndex < allAnchorElement.length - 1; anchorIndex++) {
+                  const classList = allAnchorElement[anchorIndex].classList;
+                  for (let classIndex = 0; classIndex < classList.length; classIndex++) {
+                    const cls = classList[classIndex];
+                    if (cls === "text-white" || cls === "bg-dark") {
+                      allAnchorElement[anchorIndex].classList.remove("text-white");
+                      allAnchorElement[anchorIndex].classList.remove("bg-dark");
+                    }
+                  }
+                }
+
+                allAnchorElement[numberActive].classList.add("text-white");
+                allAnchorElement[numberActive].classList.add("bg-dark");
+                renderCard();
+                return;
+              }
+
+              if (numberActive <= 1) {
+                if (min <= 0) {
+                  numberActive = 1;
+                  min = 0;
+                  allAnchorElement[1].textContent = min + 1;
+                  allAnchorElement[2].textContent = min + 2;
+                  allAnchorElement[3].textContent = min + 3;
+                  renderCard();
+                  return;
+                }
+
+                min -= 3;
+                if (min % 3 === 0) {
+                  numberActive = 3;
+                  allAnchorElement[1].classList.remove("text-white");
+                  allAnchorElement[1].classList.remove("bg-dark");
+                  allAnchorElement[3].classList.add("text-white");
+                  allAnchorElement[3].classList.add("bg-dark");
+                  allAnchorElement[1].textContent = min + 1;
+                  allAnchorElement[2].textContent = min + 2;
+                  allAnchorElement[3].textContent = min + 3;
+                  renderCard();
+                  return;
+                }
+              }
+            });
+
+            nextAnchorElement.addEventListener("click", () => {
+              if (min >= maxLengthNumberPagination - 3) {
+                if (numberActive === 3) {
+                  numberActive = 3;
+                  for (let anchorIndex = 1; anchorIndex < allAnchorElement.length - 1; anchorIndex++) {
+                    const classList = allAnchorElement[anchorIndex].classList;
+                    for (let classIndex = 0; classIndex < classList.length; classIndex++) {
+                      const cls = classList[classIndex];
+
+                      if (cls === "text-white" || cls === "bg-dark") {
+                        allAnchorElement[anchorIndex].classList.remove("text-white");
+                        allAnchorElement[anchorIndex].classList.remove("bg-dark");
+                        allAnchorElement[anchorIndex].classList.add("text-black");
+                      }
+                    }
+                  }
+
+                  allAnchorElement[numberActive].classList.add("text-white");
+                  allAnchorElement[numberActive].classList.add("bg-dark");
+                  return;
+                }
+              }
+
+              allAnchorElement[1].classList.add("text-black");
+              if (numberActive <= 3) {
+                numberActive += 1;
+                for (let anchorIndex = 1; anchorIndex < allAnchorElement.length - 1; anchorIndex++) {
+                  const classList = allAnchorElement[anchorIndex].classList;
+                  for (let classIndex = 0; classIndex < classList.length; classIndex++) {
+                    const cls = classList[classIndex];
+                    if (cls === "text-white" || cls === "bg-dark") {
+                      allAnchorElement[anchorIndex].classList.remove("text-white");
+                      allAnchorElement[anchorIndex].classList.remove("bg-dark");
+                    }
+                  }
+                }
+              }
+              if (numberActive > 3) {
+                numberActive = 1;
+                min += 3;
+                allAnchorElement[1].textContent = min + 1;
+                allAnchorElement[2].textContent = min + 2;
+                allAnchorElement[3].textContent = min + 3;
+              }
+              allAnchorElement[numberActive].classList.add("text-white");
+              allAnchorElement[numberActive].classList.add("bg-dark");
+              renderCard();
+              return;
+            });
+          }
+        };
+        xhr.send();
+      }
+    </script>
+    <!-- DOM -->
+
+    <!-- Dom pagination -->
+    <!-- Dom Pagination -->
+  </body>
+</html>
