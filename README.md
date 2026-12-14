@@ -5,6 +5,7 @@ Version : 1.0.1
 Website : https://sanmii1.github.io/Gokanji/
 
 ## Arsitektur 
+[![My Skills](https://skillicons.dev/icons?i=js,html,css,bootstrap)](https://skillicons.dev)
 ### 1. Bootstrap (Framework CSS)
 * Navbar (Komponen) : Gokanji menggunakan komponen *navbar* untuk navigasi menu.
 * Modal (Komponen) : Gokanji menggunakan komponen *modal* untuk menampilkan detail kanji.
